@@ -1,0 +1,1 @@
+from pathlib import Pathp = Path(r"literature_dialogues\dialogue_text.txt")s = p.read_text(encoding="utf-8")print("len:", len(s))print("newlines:", s.count("\n"))print(repr(s[:1000]))
