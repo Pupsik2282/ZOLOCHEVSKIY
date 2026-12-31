@@ -64,4 +64,4 @@ async def on_message(message):
 
     await message.channel.send(out.replace("\n", " "))
 
-bot.run('MTU4NzU2NTkyMzEzMTQ2MTkxNw.Gcae7R.qP0tO22bNOTE_mjr0LOc4Gl61mZxJOGDaDoxNs')
+bot.run('koch')
